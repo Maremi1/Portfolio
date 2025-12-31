@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Award-winning portfolio of a world-class creative developer and designer. Crafting digital experiences that inspire.">
+    <title>JB | Creative Developer & Designer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Custom Cursor -->
+    <div class="cursor" id="cursor">
+        <div class="cursor-dot"></div>
+        <div class="cursor-outline"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="nav" id="nav">
+        <a href="#hero" class="nav-logo">JB<span class="accent">.</span></a>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+            <span></span><span></span><span></span>
+        </button>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#about" data-text="About">About</a></li>
+            <li><a href="#projects" data-text="Projects">Projects</a></li>
+            <li><a href="#skills" data-text="Skills">Skills</a></li>
+            <li><a href="#testimonials" data-text="Testimonials">Testimonials</a></li>
+            <li><a href="#contact" class="nav-cta">Let's Talk</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-bg">
+            <div class="gradient-orb orb-1"></div>
+            <div class="gradient-orb orb-2"></div>
+            <div class="gradient-orb orb-3"></div>
+        </div>
+        <div class="hero-content">
+            <p class="hero-eyebrow reveal-text">Creative Developer & Designer</p>
+            <h1 class="hero-title">
+                <span class="title-line reveal-text">I craft digital</span>
+                <span class="title-line reveal-text">experiences that</span>
+                <span class="title-line accent-gradient reveal-text">inspire & convert</span>
+            </h1>
+            <p class="hero-subtitle reveal-text">Transforming ambitious ideas into award-winning digital products through strategic design and cutting-edge development.</p>
+            <div class="hero-cta reveal-text">
+                <a href="#projects" class="btn btn-primary magnetic">View My Work</a>
+                <a href="#contact" class="btn btn-ghost magnetic">Get in Touch</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-line"></div>
+            <span>Scroll to explore</span>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-number">01</span>
+                <h2 class="section-title reveal-text">About Me</h2>
+            </div>
+            <div class="about-grid">
+                <div class="about-visual">
+                    <div class="about-image-wrapper">
+                        <div class="about-image" id="aboutImage"></div>
+                        <div class="about-image-frame"></div>
+                    </div>
+                    <div class="about-stats">
+                        <div class="stat-item reveal-text">
+                            <span class="stat-number" data-count="8">0</span><span class="stat-suffix">+</span>
+                            <span class="stat-label">Years Experience</span>
+                        </div>
+                        <div class="stat-item reveal-text">
+                            <span class="stat-number" data-count="50">0</span><span class="stat-suffix">+</span>
+                            <span class="stat-label">Projects Delivered</span>
+                        </div>
+                        <div class="stat-item reveal-text">
+                            <span class="stat-number" data-count="30">0</span><span class="stat-suffix">+</span>
+                            <span class="stat-label">Happy Clients</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-content">
+                    <div class="about-intro reveal-text">
+                        <p class="lead">I'm a multidisciplinary creative who bridges the gap between stunning design and flawless functionality.</p>
+                    </div>
+                    <div class="about-story reveal-text">
+                        <p>Based in the digital realm, I specialize in creating immersive web experiences that captivate users and drive results. My approach combines strategic thinking with pixel-perfect execution.</p>
+                        <p>Every project is an opportunity to push boundaries and create something truly exceptional. I believe in the power of thoughtful design to transform businesses and connect with audiences on a deeper level.</p>
+                    </div>
+                    <div class="about-philosophy reveal-text">
+                        <h3>My Philosophy</h3>
+                        <div class="philosophy-items">
+                            <div class="philosophy-item">
+                                <span class="philosophy-icon">◆</span>
+                                <span>Less but better</span>
+                            </div>
+                            <div class="philosophy-item">
+                                <span class="philosophy-icon">◆</span>
+                                <span>Details make perfection</span>
+                            </div>
+                            <div class="philosophy-item">
+                                <span class="philosophy-icon">◆</span>
+                                <span>User-first, always</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects" id="projects">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-number">02</span>
+                <h2 class="section-title reveal-text">Selected Work</h2>
+                <p class="section-subtitle reveal-text">A curated collection of projects that showcase my expertise in creating impactful digital experiences.</p>
+            </div>
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <article class="project-card reveal-text" data-project="1">
+                    <div class="project-image">
+                        <div class="project-img-placeholder" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);"></div>
+                        <div class="project-overlay">
+                            <span class="project-view">View Case Study</span>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-meta">
+                            <span class="project-category">Web Design</span>
+                            <span class="project-year">2024</span>
+                        </div>
+                        <h3 class="project-title">Nexus Finance Platform</h3>
+                        <p class="project-desc">Reimagining digital banking with a focus on clarity and trust.</p>
+                        <div class="project-tags">
+                            <span>UI/UX</span><span>React</span><span>Fintech</span>
+                        </div>
+                        <div class="project-details">
+                            <div class="detail-block">
+                                <h4>Challenge</h4>
+                                <p>Transform a complex financial platform into an intuitive experience that builds user confidence.</p>
+                            </div>
+                            <div class="detail-block">
+                                <h4>Solution</h4>
+                                <p>Designed a clean, data-rich interface with progressive disclosure and real-time insights.</p>
+                            </div>
+                            <div class="detail-block">
+                                <h4>Impact</h4>
+                                <p>40% increase in user engagement, 60% reduction in support tickets.</p>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 2 -->
+                <article class="project-card reveal-text" data-project="2">
+                    <div class="project-image">
+                        <div class="project-img-placeholder" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);"></div>
+                        <div class="project-overlay">
+                            <span class="project-view">View Case Study</span>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-meta">
+                            <span class="project-category">Brand & Web</span>
+                            <span class="project-year">2024</span>
+                        </div>
+                        <h3 class="project-title">Aria Wellness App</h3>
+                        <p class="project-desc">A holistic wellness experience that nurtures mind and body.</p>
+                        <div class="project-tags">
+                            <span>Branding</span><span>Mobile</span><span>Health</span>
+                        </div>
+                        <div class="project-details">
+                            <div class="detail-block">
+                                <h4>Challenge</h4>
+                                <p>Create a calming digital space that encourages daily wellness habits.</p>
+                            </div>
+                            <div class="detail-block">
+                                <h4>Solution</h4>
+                                <p>Soft, organic design language with personalized journeys and gentle animations.</p>
+                            </div>
+                            <div class="detail-block">
+                                <h4>Impact</h4>
+                                <p>500K+ downloads, 4.9 App Store rating, featured by Apple.</p>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 3 -->
+                <article class="project-card reveal-text" data-project="3">
+                    <div class="project-image">
+                        <div class="project-img-placeholder" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);"></div>
+                        <div class="project-overlay">
+                            <span class="project-view">View Case Study</span>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-meta">
+                            <span class="project-category">E-commerce</span>
+                            <span class="project-year">2023</span>
+                        </div>
+                        <h3 class="project-title">Lumière Fashion House</h3>
+                        <p class="project-desc">Luxury e-commerce that feels like a boutique experience.</p>
+                        <div class="project-tags">
+                            <span>Shopify</span><span>3D</span><span>Fashion</span>
+                        </div>
+                        <div class="project-details">
+                            <div class="detail-block">
+                                <h4>Challenge</h4>
+                                <p>Translate the in-store luxury experience to digital without losing exclusivity.</p>
+                            </div>
+                            <div class="detail-block">
+                                <h4>Solution</h4>
+                                <p>Immersive product showcases with 3D views and curated editorial content.</p>
+                            </div>
+                            <div class="detail-block">
+                                <h4>Impact</h4>
+                                <p>200% increase in average order value, 3x conversion rate improvement.</p>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 4 -->
+                <article class="project-card reveal-text" data-project="4">
+                    <div class="project-image">
+                        <div class="project-img-placeholder" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);"></div>
+                        <div class="project-overlay">
+                            <span class="project-view">View Case Study</span>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-meta">
+                            <span class="project-category">SaaS Platform</span>
+                            <span class="project-year">2023</span>
+                        </div>
+                        <h3 class="project-title">Pulse Analytics Dashboard</h3>
+                        <p class="project-desc">Making complex data beautiful and actionable.</p>
+                        <div class="project-tags">
+                            <span>Data Viz</span><span>Vue.js</span><span>B2B</span>
+                        </div>
+                        <div class="project-details">
+                            <div class="detail-block">
+                                <h4>Challenge</h4>
+                                <p>Present overwhelming data in a way that drives quick decisions.</p>
+                            </div>
+                            <div class="detail-block">
+                                <h4>Solution</h4>
+                                <p>Hierarchical dashboard with smart defaults and customizable widgets.</p>
+                            </div>
+                            <div class="detail-block">
+                                <h4>Impact</h4>
+                                <p>Reduced time-to-insight by 70%, enterprise adoption doubled.</p>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills" id="skills">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-number">03</span>
+                <h2 class="section-title reveal-text">Expertise</h2>
+                <p class="section-subtitle reveal-text">A constellation of skills refined through years of passion and practice.</p>
+            </div>
+            <div class="skills-constellation">
+                <div class="constellation-center">
+                    <span>Core</span>
+                </div>
+                <div class="skill-orbit orbit-1">
+                    <div class="skill-node" data-skill="UI/UX Design" style="--angle: 0deg;">
+                        <span class="skill-icon">◈</span>
+                        <span class="skill-name">UI/UX Design</span>
+                    </div>
+                    <div class="skill-node" data-skill="Frontend Dev" style="--angle: 90deg;">
+                        <span class="skill-icon">◈</span>
+                        <span class="skill-name">Frontend Dev</span>
+                    </div>
+                    <div class="skill-node" data-skill="Creative Direction" style="--angle: 180deg;">
+                        <span class="skill-icon">◈</span>
+                        <span class="skill-name">Creative Direction</span>
+                    </div>
+                    <div class="skill-node" data-skill="Motion Design" style="--angle: 270deg;">
+                        <span class="skill-icon">◈</span>
+                        <span class="skill-name">Motion Design</span>
+                    </div>
+                </div>
+                <div class="skill-orbit orbit-2">
+                    <div class="skill-node" data-skill="React" style="--angle: 30deg;">
+                        <span class="skill-icon">◇</span>
+                        <span class="skill-name">React</span>
+                    </div>
+                    <div class="skill-node" data-skill="Vue.js" style="--angle: 90deg;">
+                        <span class="skill-icon">◇</span>
+                        <span class="skill-name">Vue.js</span>
+                    </div>
+                    <div class="skill-node" data-skill="Figma" style="--angle: 150deg;">
+                        <span class="skill-icon">◇</span>
+                        <span class="skill-name">Figma</span>
+                    </div>
+                    <div class="skill-node" data-skill="Three.js" style="--angle: 210deg;">
+                        <span class="skill-icon">◇</span>
+                        <span class="skill-name">Three.js</span>
+                    </div>
+                    <div class="skill-node" data-skill="GSAP" style="--angle: 270deg;">
+                        <span class="skill-icon">◇</span>
+                        <span class="skill-name">GSAP</span>
+                    </div>
+                    <div class="skill-node" data-skill="Webflow" style="--angle: 330deg;">
+                        <span class="skill-icon">◇</span>
+                        <span class="skill-name">Webflow</span>
+                    </div>
+                </div>
+            </div>
+            <div class="skills-list">
+                <div class="skill-category reveal-text">
+                    <h3>Design</h3>
+                    <ul>
+                        <li>User Interface Design</li>
+                        <li>User Experience Strategy</li>
+                        <li>Design Systems</li>
+                        <li>Prototyping & Testing</li>
+                        <li>Brand Identity</li>
+                    </ul>
+                </div>
+                <div class="skill-category reveal-text">
+                    <h3>Development</h3>
+                    <ul>
+                        <li>HTML/CSS/JavaScript</li>
+                        <li>React & Vue.js</li>
+                        <li>Animation & WebGL</li>
+                        <li>Responsive Design</li>
+                        <li>Performance Optimization</li>
+                    </ul>
+                </div>
+                <div class="skill-category reveal-text">
+                    <h3>Tools</h3>
+                    <ul>
+                        <li>Figma & Sketch</li>
+                        <li>After Effects</li>
+                        <li>VS Code</li>
+                        <li>Git & GitHub</li>
+                        <li>Notion & Linear</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-number">04</span>
+                <h2 class="section-title reveal-text">Kind Words</h2>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card reveal-text">
+                    <div class="testimonial-quote">"</div>
+                    <p class="testimonial-text">Working with JB was transformative. They didn't just deliver a website—they crafted an experience that elevated our entire brand perception.</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar"></div>
+                        <div class="author-info">
+                            <span class="author-name">Sarah Chen</span>
+                            <span class="author-role">CEO, Nexus Finance</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card featured reveal-text">
+                    <div class="testimonial-quote">"</div>
+                    <p class="testimonial-text">Exceptional attention to detail and a truly collaborative spirit. The final product exceeded every expectation we had.</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar"></div>
+                        <div class="author-info">
+                            <span class="author-name">Marcus Rivera</span>
+                            <span class="author-role">Founder, Aria Wellness</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card reveal-text">
+                    <div class="testimonial-quote">"</div>
+                    <p class="testimonial-text">A rare talent who understands both design and development. Our conversion rates speak for themselves.</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar"></div>
+                        <div class="author-info">
+                            <span class="author-name">Elena Dubois</span>
+                            <span class="author-role">Creative Director, Lumière</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="achievements reveal-text">
+                <div class="achievement-item">
+                    <span class="achievement-icon">🏆</span>
+                    <span class="achievement-text">Awwwards SOTD Winner</span>
+                </div>
+                <div class="achievement-item">
+                    <span class="achievement-icon">⭐</span>
+                    <span class="achievement-text">CSS Design Awards</span>
+                </div>
+                <div class="achievement-item">
+                    <span class="achievement-icon">🎯</span>
+                    <span class="achievement-text">FWA of the Day</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="contact-wrapper">
+                <div class="contact-content">
+                    <div class="section-header">
+                        <span class="section-number">05</span>
+                        <h2 class="section-title reveal-text">Let's Create Together</h2>
+                    </div>
+                    <p class="contact-intro reveal-text">Have a project in mind? I'd love to hear about it. Let's discuss how we can bring your vision to life.</p>
+                    <div class="contact-info reveal-text">
+                        <a href="mailto:hello@jb.design" class="contact-email">hello@jb.design</a>
+                        <div class="contact-availability">
+                            <span class="availability-dot"></span>
+                            <span>Available for new projects</span>
+                        </div>
+                    </div>
+                    <div class="contact-social reveal-text">
+                        <a href="#" class="social-link magnetic" aria-label="LinkedIn">Li</a>
+                        <a href="#" class="social-link magnetic" aria-label="Twitter">Tw</a>
+                        <a href="#" class="social-link magnetic" aria-label="Dribbble">Dr</a>
+                        <a href="#" class="social-link magnetic" aria-label="GitHub">Gh</a>
+                    </div>
+                </div>
+                <form class="contact-form reveal-text" id="contactForm">
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" required placeholder=" ">
+                        <label for="name">Your Name</label>
+                        <span class="form-line"></span>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" required placeholder=" ">
+                        <label for="email">Email Address</label>
+                        <span class="form-line"></span>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" name="message" rows="4" required placeholder=" "></textarea>
+                        <label for="message">Tell me about your project</label>
+                        <span class="form-line"></span>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-submit magnetic">
+                        <span>Send Message</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M5 12h14M12 5l7 7-7 7"/>
+                        </svg>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <span class="footer-logo">JB<span class="accent">.</span></span>
+                <p class="footer-text">Crafting digital experiences that inspire.</p>
+                <p class="footer-copyright">© 2025 JB. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
